@@ -12,3 +12,34 @@ _StringBuilder( initialCapacity )_
 
 _StringBuilder( initialText )_
 * Initial text will be set and the capacity will be set to length of initial text * 2
+
+**Methods**
+
+_Add( addedText )_
+* Appends text to string builder
+
+_AddLine( addedText )_
+* Appends text to string builder along with end of line (Windows style)
+
+_Clear()_
+* Clears the text content of the string buffer object
+
+_ToString()_
+* Returns the text stored in the string builder
+
+**Properties**
+
+_Char( position )_
+* Sets or retrieves character at given position
+* Position is 1 based, that means, first character = 1
+
+_CharCode( position )_
+* Sets or retrieves character ASCII code at given position
+* Position is 1 based, that means, first character = 1
+
+_Length_
+* Retrieves length of the text currently stored in string builder
+* Read only
+
+_Capacity_
+* Sets or retrieves current capacity of internal character buffer
