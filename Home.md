@@ -3,6 +3,7 @@ This wiki serves as simple documentation for the thinBasic_StringBuilder module.
 **Constructors**
 
 The StringBuilder has 3 constructors:
+
 _StringBuilder_
 * Initial capacity will be set to 16 characters
 
