@@ -15,8 +15,9 @@ _StringBuilder( initialText )_
 
 **Methods**
 
-_Add( addedText )_
+_Add( addedText [, anotherText] )_
 * Appends text to string builder
+* Can take any number of comma delimited parameters
 
 _AddLine( addedText )_
 * Appends text to string builder along with end of line (Windows style)
