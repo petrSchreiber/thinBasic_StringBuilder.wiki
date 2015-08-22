@@ -6,6 +6,7 @@ Since then, you should be able to reference the module easily as:
 
     uses "stringBuilder"
 
+## Implemented functionality
 **Constructors**
 
 The StringBuilder has 3 constructors:
