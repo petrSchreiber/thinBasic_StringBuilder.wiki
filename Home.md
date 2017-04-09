@@ -1,7 +1,7 @@
 This module provides you with fast and efficient string concatenation engine.
 
 ## How to start using it
-Place the `thinBasic_stringBuilder.dll` to `Mod` directory inside your thinBasic installation.
+Place the `thinBasic_stringBuilder.dll` to `Lib` directory inside your thinBasic installation.
 Since then, you should be able to reference the module easily as:
 
     uses "stringBuilder"
