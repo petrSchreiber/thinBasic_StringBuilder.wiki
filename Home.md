@@ -52,5 +52,9 @@ _Length_
 _Capacity_
 * Sets or retrieves current capacity of internal character buffer
 
+_DataPtr_
+* Retrieves pointer to internal data structure
+* This value might change after using Clear(), Add() or AddLine() methods
+
 ##Where to get support
 Please join us at the heart of ThinBASIC - at official forums. There is dedicated [discussion](http://www.thinbasic.com/community/showthread.php?12447-StringBuilder-for-ThinBASIC-GitHub).
