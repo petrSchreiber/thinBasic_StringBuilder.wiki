@@ -30,7 +30,9 @@ _AddLine( addedText )_
 * Appends text to string builder along with end of line (Windows style)
 
 _Clear()_
-* Clears the text content of the string buffer object
+* Clears the text content of the string buffer object. The capacity will be reset to initial value:
+  * 16 by default, or user specified
+  * for string initialized string builder, the capacity will be set to initial string length * 2
 
 _ToString()_
 * Returns the text stored in the string builder
